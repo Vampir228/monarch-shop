@@ -53,19 +53,19 @@
      "id": "blue",
      "ru": "Синий",
      "uz": "Ko'k",
-     "photo": "photos/n-beanie-blue.jpg"
+     "photo": "photos/card-beanie-blue.jpg"
     },
     {
      "id": "navy",
      "ru": "Тёмно-синий",
      "uz": "To'q ko'k",
-     "photo": "photos/n-beanie-navy.jpg"
+     "photo": "photos/card-beanie-navy.jpg"
     },
     {
      "id": "grey",
      "ru": "Серый",
      "uz": "Kulrang",
-     "photo": "photos/n-beanie-grey.jpg"
+     "photo": "photos/card-beanie-grey.jpg"
     }
    ],
    "photos": []
@@ -86,37 +86,37 @@
      "id": "brown",
      "ru": "Коричневый",
      "uz": "Jigarrang",
-     "photo": "photos/n-cap-brown.jpg"
+     "photo": "photos/card-cap-brown.jpg"
     },
     {
      "id": "black",
      "ru": "Чёрный",
      "uz": "Qora",
-     "photo": "photos/n-cap-black.jpg"
+     "photo": "photos/card-cap-black.jpg"
     },
     {
      "id": "lgrey",
      "ru": "Светло-серый",
      "uz": "Och kulrang",
-     "photo": "photos/n-cap-lgrey.jpg"
+     "photo": "photos/card-cap-lgrey.jpg"
     },
     {
      "id": "blue",
      "ru": "Синий",
      "uz": "Ko'k",
-     "photo": "photos/n-cap-blue.jpg"
+     "photo": "photos/card-cap-blue.jpg"
     },
     {
      "id": "navy",
      "ru": "Тёмно-синий",
      "uz": "To'q ko'k",
-     "photo": "photos/n-cap-navy.jpg"
+     "photo": "photos/card-cap-navy.jpg"
     },
     {
      "id": "dgrey",
      "ru": "Тёмно-серый",
      "uz": "To'q kulrang",
-     "photo": "photos/n-cap-dgrey.jpg"
+     "photo": "photos/card-cap-dgrey.jpg"
     }
    ],
    "photos": []
@@ -141,25 +141,25 @@
      "id": "black",
      "ru": "Чёрный",
      "uz": "Qora",
-     "photo": "photos/n-jumper-black.jpg"
+     "photo": "photos/card-jumper-black.jpg"
     },
     {
      "id": "navy",
      "ru": "Тёмно-синий",
      "uz": "To'q ko'k",
-     "photo": "photos/n-jumper-navy.jpg"
+     "photo": "photos/card-jumper-navy.jpg"
     },
     {
      "id": "taupe",
      "ru": "Тауп",
      "uz": "Taup",
-     "photo": "photos/n-jumper-taupe.jpg"
+     "photo": "photos/card-jumper-taupe.jpg"
     },
     {
      "id": "choco",
      "ru": "Шоколадный",
      "uz": "Shokolad",
-     "photo": "photos/n-jumper-choco.jpg"
+     "photo": "photos/card-jumper-choco.jpg"
     }
    ],
    "photos": []
@@ -180,19 +180,19 @@
      "id": "light",
      "ru": "Светлый",
      "uz": "Och rang",
-     "photo": "photos/n-wallet-light.jpg"
+     "photo": "photos/card-wallet-light.jpg"
     },
     {
      "id": "black",
      "ru": "Чёрный",
      "uz": "Qora",
-     "photo": "photos/n-wallet-black.jpg"
+     "photo": "photos/card-wallet-black.jpg"
     },
     {
      "id": "burgundy",
      "ru": "Бордовый",
      "uz": "To'q qizil",
-     "photo": "photos/n-wallet-burgundy.jpg"
+     "photo": "photos/card-wallet-burgundy.jpg"
     }
    ],
    "photos": []
@@ -217,25 +217,25 @@
      "id": "blue",
      "ru": "Синий",
      "uz": "Ko'k",
-     "photo": "photos/n-jacket-blue.jpg"
+     "photo": "photos/card-jacket-blue.jpg"
     },
     {
      "id": "black",
      "ru": "Чёрный",
      "uz": "Qora",
-     "photo": "photos/n-jacket-black.jpg"
+     "photo": "photos/card-jacket-black.jpg"
     },
     {
      "id": "olive",
      "ru": "Оливковый",
      "uz": "Zaytun rang",
-     "photo": "photos/n-jacket-olive.jpg"
+     "photo": "photos/card-jacket-olive.jpg"
     },
     {
      "id": "navy",
      "ru": "Тёмно-синий",
      "uz": "To'q ko'k",
-     "photo": "photos/n-jacket-navy.jpg"
+     "photo": "photos/card-jacket-navy.jpg"
     }
    ],
    "photos": []
@@ -262,13 +262,13 @@
      "id": "brown",
      "ru": "Коричневые",
      "uz": "Jigarrang",
-     "photo": "photos/n-chelsea-brown.jpg"
+     "photo": "photos/card-chelsea-brown.jpg"
     },
     {
      "id": "black",
      "ru": "Чёрные",
      "uz": "Qora",
-     "photo": "photos/n-chelsea-black.jpg"
+     "photo": "photos/card-chelsea-black.jpg"
     }
    ],
    "photos": []
