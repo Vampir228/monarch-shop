@@ -27,8 +27,8 @@
   },
   {
    "id": "caps",
-   "title": "Кепки",
-   "title_uz": "Kepkalar"
+   "title": "Головные уборы",
+   "title_uz": "Bosh kiyimlar"
   },
   {
    "id": "acc",
@@ -37,6 +37,270 @@
   }
  ],
  "products": [
+  {
+   "id": "n-beanie",
+   "cat": "caps",
+   "price": 179000,
+   "sizes": [
+    "ONE"
+   ],
+   "title": "Вязаная шапка",
+   "title_uz": "To'qilgan shapka",
+   "description": "Плотная вязка, отворот с вышивкой.",
+   "description_uz": "Zich to'quv, kashtali qaytarma.",
+   "colors": [
+    {
+     "id": "blue",
+     "ru": "Синий",
+     "uz": "Ko'k",
+     "photo": "photos/n-beanie-blue.jpg"
+    },
+    {
+     "id": "navy",
+     "ru": "Тёмно-синий",
+     "uz": "To'q ko'k",
+     "photo": "photos/n-beanie-navy.jpg"
+    },
+    {
+     "id": "grey",
+     "ru": "Серый",
+     "uz": "Kulrang",
+     "photo": "photos/n-beanie-grey.jpg"
+    }
+   ],
+   "photos": [
+    "photos/n-beanie-blue.jpg",
+    "photos/n-beanie-navy.jpg",
+    "photos/n-beanie-grey.jpg"
+   ]
+  },
+  {
+   "id": "n-cap",
+   "cat": "caps",
+   "price": 179000,
+   "sizes": [
+    "ONE"
+   ],
+   "title": "Кепка",
+   "title_uz": "Kepka",
+   "description": "Вышитый логотип, размер регулируется.",
+   "description_uz": "Kashta logotip, o'lchami sozlanadi.",
+   "colors": [
+    {
+     "id": "brown",
+     "ru": "Коричневый",
+     "uz": "Jigarrang",
+     "photo": "photos/n-cap-brown.jpg"
+    },
+    {
+     "id": "black",
+     "ru": "Чёрный",
+     "uz": "Qora",
+     "photo": "photos/n-cap-black.jpg"
+    },
+    {
+     "id": "lgrey",
+     "ru": "Светло-серый",
+     "uz": "Och kulrang",
+     "photo": "photos/n-cap-lgrey.jpg"
+    },
+    {
+     "id": "blue",
+     "ru": "Синий",
+     "uz": "Ko'k",
+     "photo": "photos/n-cap-blue.jpg"
+    },
+    {
+     "id": "navy",
+     "ru": "Тёмно-синий",
+     "uz": "To'q ko'k",
+     "photo": "photos/n-cap-navy.jpg"
+    },
+    {
+     "id": "dgrey",
+     "ru": "Тёмно-серый",
+     "uz": "To'q kulrang",
+     "photo": "photos/n-cap-dgrey.jpg"
+    }
+   ],
+   "photos": [
+    "photos/n-cap-brown.jpg",
+    "photos/n-cap-black.jpg",
+    "photos/n-cap-lgrey.jpg",
+    "photos/n-cap-blue.jpg",
+    "photos/n-cap-navy.jpg",
+    "photos/n-cap-dgrey.jpg"
+   ]
+  },
+  {
+   "id": "n-jumper",
+   "cat": "knit",
+   "price": 229000,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "title": "Джемпер с молнией",
+   "title_uz": "Zamokli jemper",
+   "description": "Рубчатая вязка, воротник-стойка на молнии.",
+   "description_uz": "Qovurg'ali to'quv, zamokli tik yoqa.",
+   "colors": [
+    {
+     "id": "black",
+     "ru": "Чёрный",
+     "uz": "Qora",
+     "photo": "photos/n-jumper-black.jpg"
+    },
+    {
+     "id": "navy",
+     "ru": "Тёмно-синий",
+     "uz": "To'q ko'k",
+     "photo": "photos/n-jumper-navy.jpg"
+    },
+    {
+     "id": "taupe",
+     "ru": "Тауп",
+     "uz": "Taup",
+     "photo": "photos/n-jumper-taupe.jpg"
+    },
+    {
+     "id": "choco",
+     "ru": "Шоколадный",
+     "uz": "Shokolad",
+     "photo": "photos/n-jumper-choco.jpg"
+    }
+   ],
+   "photos": [
+    "photos/n-jumper-black.jpg",
+    "photos/n-jumper-navy.jpg",
+    "photos/n-jumper-taupe.jpg",
+    "photos/n-jumper-choco.jpg"
+   ]
+  },
+  {
+   "id": "n-wallet",
+   "cat": "acc",
+   "price": 439000,
+   "sizes": [
+    "ONE"
+   ],
+   "title": "Кошелёк",
+   "title_uz": "Hamyon",
+   "description": "Гладкая кожа, металлическая застёжка, в подарочной коробке.",
+   "description_uz": "Silliq teri, metall qulf, sovg'a qutisida.",
+   "colors": [
+    {
+     "id": "light",
+     "ru": "Светлый",
+     "uz": "Och rang",
+     "photo": "photos/n-wallet-light.jpg"
+    },
+    {
+     "id": "black",
+     "ru": "Чёрный",
+     "uz": "Qora",
+     "photo": "photos/n-wallet-black.jpg"
+    },
+    {
+     "id": "burgundy",
+     "ru": "Бордовый",
+     "uz": "To'q qizil",
+     "photo": "photos/n-wallet-burgundy.jpg"
+    }
+   ],
+   "photos": [
+    "photos/n-wallet-light.jpg",
+    "photos/n-wallet-black.jpg",
+    "photos/n-wallet-burgundy.jpg"
+   ]
+  },
+  {
+   "id": "n-jacket",
+   "cat": "jackets",
+   "price": 499000,
+   "sizes": [
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "title": "Пуховая куртка с вязаными рукавами",
+   "title_uz": "To'qilgan yengli puxovik",
+   "description": "Стёганый перед, вязаные рукава и воротник, двусторонняя молния.",
+   "description_uz": "Qavilgan old qism, to'qilgan yeng va yoqa, ikki tomonlama zamok.",
+   "colors": [
+    {
+     "id": "blue",
+     "ru": "Синий",
+     "uz": "Ko'k",
+     "photo": "photos/n-jacket-blue.jpg"
+    },
+    {
+     "id": "black",
+     "ru": "Чёрный",
+     "uz": "Qora",
+     "photo": "photos/n-jacket-black.jpg"
+    },
+    {
+     "id": "olive",
+     "ru": "Оливковый",
+     "uz": "Zaytun rang",
+     "photo": "photos/n-jacket-olive.jpg"
+    },
+    {
+     "id": "navy",
+     "ru": "Тёмно-синий",
+     "uz": "To'q ko'k",
+     "photo": "photos/n-jacket-navy.jpg"
+    }
+   ],
+   "photos": [
+    "photos/n-jacket-blue.jpg",
+    "photos/n-jacket-black.jpg",
+    "photos/n-jacket-olive.jpg",
+    "photos/n-jacket-navy.jpg"
+   ]
+  },
+  {
+   "id": "n-chelsea",
+   "cat": "shoes",
+   "price": 539000,
+   "sizes": [
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "title": "Челси утеплённые",
+   "title_uz": "Issiq chelsi",
+   "description": "Кожа, эластичные вставки, тёплая подкладка.",
+   "description_uz": "Teri, elastik qo'shimchalar, issiq astar.",
+   "colors": [
+    {
+     "id": "brown",
+     "ru": "Коричневые",
+     "uz": "Jigarrang",
+     "photo": "photos/n-chelsea-brown.jpg"
+    },
+    {
+     "id": "black",
+     "ru": "Чёрные",
+     "uz": "Qora",
+     "photo": "photos/n-chelsea-black.jpg"
+    }
+   ],
+   "photos": [
+    "photos/n-chelsea-brown.jpg",
+    "photos/n-chelsea-black.jpg"
+   ]
+  },
   {
    "id": "card-cable",
    "cat": "cardigans",
