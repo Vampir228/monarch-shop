@@ -276,7 +276,12 @@ fetch('catalog.json?v=' + Date.now()).then(r => r.json()).then(d => {
   d.categories = d.categories.filter(c => d.products.some(p => p.cat === c.id));
   CAT = d;
   cart = cart.filter(i => { const p = P(i.id); return p && p.sizes.includes(i.size) && (!p.colors || !p.colors.length || colorOf(p, i.color)); });
-  save(); render(); })
+  save();
+  // ссылка из поста в канале: ?p=<товар> (или start_param «p_<товар>»)
+  const sp = (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || '';
+  const want = new URLSearchParams(location.search).get('p') || (sp.startsWith('p_') ? sp.slice(2) : '');
+  if (want && P(want)) { pid = want; view = 'product'; }
+  render(); })
  .catch(() => { app.innerHTML = `<p class="empty">${t('loadErr')}</p>`; });
 render();
 }
